@@ -15,7 +15,7 @@
  *   - https://github.com/handledexception/platform-espressif32/tree/esp32-s3-devkitc-1-n16r8v/boards
  *   - https://randomnerdtutorials.com/vs-code-platformio-ide-esp32-esp8266-arduino/
  *   - https://www.reddit.com/r/esp32/comments/1h09gyy/how_to_configure_esp32_s3_n16r8_in_arduino_ide/
- *
+ * 
  * Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files.
  * The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
  */
@@ -136,7 +136,8 @@ void setup() {
         Serial.print("camera stream ready -> go to: http://");
         Serial.println(esp32_IP_adr);
 
-        startCameraServer();
+        /* start the camera server */
+        start_camera_server();
     } else {
         Serial.print("Error: camera stream NOT ready!");
     }

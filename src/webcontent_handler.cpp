@@ -169,7 +169,7 @@ esp_err_t stream_handler(httpd_req_t *req){
     return res;
 }
 
-void startCameraServer(){
+void start_camera_server(){
     httpd_config_t config = HTTPD_DEFAULT_CONFIG();
     config.server_port = 80;
 

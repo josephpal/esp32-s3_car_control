@@ -136,7 +136,8 @@ void setup() {
         Serial.print("camera stream ready -> go to: http://");
         Serial.println(esp32_IP_adr);
 
-        startCameraServer();
+        /* start the camera server */
+        start_camera_server();
     } else {
         Serial.print("Error: camera stream NOT ready!");
     }
